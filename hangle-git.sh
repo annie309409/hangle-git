@@ -1,4 +1,15 @@
 #!/usr/bin/env bash
+
+# /**
+#  * hangle-git 1.0.0
+#  * Windows Git Bash에서 자주 쓰는 Git 작업을 한글 명령으로 제공하는 CLI 도구
+#  * https://www.npmjs.com/package/hangle-git
+#  *
+#  * 저작권 2026 Annie
+#  *
+#  * 배포 연도: 2026
+#  */
+
 eval "$(printf '%s' \
   'IyEvdXNyL2Jpbi9lbnYgYmFzaArstpTqsIAoKXsKaWYgW1sgJCMgLWVxIDAgXV07dGhlbgppZiBj' \
   'b21tYW5kIGdpdCBhZGQgLjt0aGVuCnByaW50ZiAn7LaU6rCA6rCAIOyZhOujjOuQmOyXiOyKteuL' \

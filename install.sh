@@ -1,4 +1,15 @@
 #!/usr/bin/env bash
+
+# /**
+#  * hangle-git 1.0.0
+#  * Windows Git Bash에 한글 Git CLI 도구를 설치하는 스크립트
+#  * https://www.npmjs.com/package/hangle-git
+#  *
+#  * 저작권 2026 Annie
+#  *
+#  * 배포 연도: 2026
+#  */
+
 _hangle_git_install()(set -euo pipefail
 : "${HOME:?HOME is not set}"
 source_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")"&&pwd)"
