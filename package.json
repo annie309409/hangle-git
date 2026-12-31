@@ -1,6 +1,6 @@
 {
   "name": "hangle-git",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Git Bash에서 Git 작업을 한국어 명령으로 실행합니다.",
   "author": "anniepark",
   "keywords": [
