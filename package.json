@@ -1,0 +1,39 @@
+{
+  "name": "hangle-git",
+  "version": "1.0.0",
+  "description": "Git Bash에서 Git 작업을 한국어 명령으로 실행합니다.",
+  "author": "anniepark",
+  "keywords": [
+    "git",
+    "git-bash",
+    "git-for-windows",
+    "bash",
+    "shell",
+    "terminal",
+    "command-line",
+    "cli",
+    "version-control",
+    "git-commands",
+    "git-wrapper",
+    "korean",
+    "korean-git",
+    "korean-cli",
+    "hangul",
+    "localization",
+    "한글",
+    "한국어",
+    "깃",
+    "깃명령어",
+    "한글깃",
+    "한국어깃",
+    "깃배시",
+    "터미널",
+    "명령어",
+    "버전관리"
+  ],
+  "files": [
+    "README.md",
+    "hangle-git.sh",
+    "install.sh"
+  ]
+}
